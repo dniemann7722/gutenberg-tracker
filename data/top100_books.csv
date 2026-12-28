@@ -1799,3 +1799,103 @@ scrape_date,window,rank,ebook_id,title_and_author,downloads
 2026-12-21,last_7_days,98,113,The Secret Garden by Frances Hodgson Burnett,8211
 2026-12-21,last_7_days,99,20203,Autobiography of Benjamin Franklin by Benjamin Franklin,8183
 2026-12-21,last_7_days,100,244,A Study in Scarlet by Arthur Conan Doyle,8109
+2026-12-28,last_7_days,1,1342,Pride and Prejudice by Jane Austen,81684
+2026-12-28,last_7_days,2,11,Alice's Adventures in Wonderland by Lewis Carroll,56885
+2026-12-28,last_7_days,3,2701,"Moby Dick; Or, The Whale by Herman Melville",50578
+2026-12-28,last_7_days,4,46,A Christmas Carol in Prose; Being a Ghost Story of Christmas by Charles Dickens,46885
+2026-12-28,last_7_days,5,1661,The Adventures of Sherlock Holmes by Arthur Conan Doyle,41031
+2026-12-28,last_7_days,6,84,"Frankenstein; or, The modern Prometheus by Mary Wollstonecraft Shelley",38199
+2026-12-28,last_7_days,7,1184,The Count of Monte Cristo by Alexandre Dumas and Auguste Maquet,37740
+2026-12-28,last_7_days,8,2600,War and Peace by graf Leo Tolstoy,34260
+2026-12-28,last_7_days,9,55,The Wonderful Wizard of Oz by L. Frank Baum,30556
+2026-12-28,last_7_days,10,345,Dracula by Bram Stoker,29538
+2026-12-28,last_7_days,11,28054,The Brothers Karamazov by Fyodor Dostoyevsky,28979
+2026-12-28,last_7_days,12,98,A Tale of Two Cities by Charles Dickens,26970
+2026-12-28,last_7_days,13,135,Les Misérables by Victor Hugo,26653
+2026-12-28,last_7_days,14,45,Anne of Green Gables by L. M. Montgomery,26200
+2026-12-28,last_7_days,15,36,The war of the worlds by H. G. Wells,25946
+2026-12-28,last_7_days,16,100,The Complete Works of William Shakespeare by William Shakespeare,25589
+2026-12-28,last_7_days,17,1399,Anna Karenina by graf Leo Tolstoy,23836
+2026-12-28,last_7_days,18,1260,Jane Eyre: An Autobiography by Charlotte Brontë,23713
+2026-12-28,last_7_days,19,145,Middlemarch by George Eliot,23560
+2026-12-28,last_7_days,20,205,"Walden, and On The Duty Of Civil Disobedience by Henry David Thoreau",23231
+2026-12-28,last_7_days,21,7256,The Gift of the Magi by O. Henry,23008
+2026-12-28,last_7_days,22,174,The Picture of Dorian Gray by Oscar Wilde,22897
+2026-12-28,last_7_days,23,996,Don Quixote by Miguel de Cervantes Saavedra,22528
+2026-12-28,last_7_days,24,8492,The King in Yellow by Robert W. Chambers,22441
+2026-12-28,last_7_days,25,829,Gulliver's Travels into Several Remote Nations of the World by Jonathan Swift,22275
+2026-12-28,last_7_days,26,2148,The Works of Edgar Allan Poe — Volume 2 by Edgar Allan Poe,21678
+2026-12-28,last_7_days,27,2680,Meditations by Emperor of Rome Marcus Aurelius,21542
+2026-12-28,last_7_days,28,2554,Crime and Punishment by Fyodor Dostoyevsky,21245
+2026-12-28,last_7_days,29,236,The Jungle Book by Rudyard Kipling,21100
+2026-12-28,last_7_days,30,1257,The three musketeers by Alexandre Dumas and Auguste Maquet,20499
+2026-12-28,last_7_days,31,164,Twenty Thousand Leagues under the Sea by Jules Verne,20196
+2026-12-28,last_7_days,32,10007,Carmilla by Joseph Sheridan Le Fanu,20088
+2026-12-28,last_7_days,33,1400,Great Expectations by Charles Dickens,19869
+2026-12-28,last_7_days,34,76864,German composition : by Hermann Lange,19794
+2026-12-28,last_7_days,35,175,The Phantom of the Opera by Gaston Leroux,19369
+2026-12-28,last_7_days,36,25344,The Scarlet Letter by Nathaniel Hawthorne,18960
+2026-12-28,last_7_days,37,583,The Woman in White by Wilkie Collins,18846
+2026-12-28,last_7_days,38,1232,The Prince by Niccolò Machiavelli,18674
+2026-12-28,last_7_days,39,155,The Moonstone by Wilkie Collins,18662
+2026-12-28,last_7_days,40,18637,The Constitution of the United States of America: Analysis and Interpretation,18576
+2026-12-28,last_7_days,41,2147,The Works of Edgar Allan Poe — Volume 1 by Edgar Allan Poe,18536
+2026-12-28,last_7_days,42,64317,The Great Gatsby by F. Scott Fitzgerald,18235
+2026-12-28,last_7_days,43,204,The innocence of Father Brown by G. K. Chesterton,18190
+2026-12-28,last_7_days,44,41,The Legend of Sleepy Hollow by Washington Irving,18157
+2026-12-28,last_7_days,45,5230,The Invisible Man: A Grotesque Romance by H. G. Wells,18155
+2026-12-28,last_7_days,46,35,The Time Machine by H. G. Wells,17948
+2026-12-28,last_7_days,47,5200,Metamorphosis by Franz Kafka,17760
+2026-12-28,last_7_days,48,1513,Romeo and Juliet by William Shakespeare,17566
+2026-12-28,last_7_days,49,110,Tess of the d'Urbervilles: A Pure Woman by Thomas Hardy,17438
+2026-12-28,last_7_days,50,120,Treasure Island by Robert Louis Stevenson,17036
+2026-12-28,last_7_days,51,10,The King James Version of the Bible,16963
+2026-12-28,last_7_days,52,6133,"The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar by Maurice Leblanc",16744
+2026-12-28,last_7_days,53,18857,A Journey to the Centre of the Earth by Jules Verne,16581
+2026-12-28,last_7_days,54,128,The Arabian Nights Entertainments by Andrew Lang,16525
+2026-12-28,last_7_days,55,159,The island of Doctor Moreau by H. G. Wells,16491
+2026-12-28,last_7_days,56,2413,Madame Bovary by Gustave Flaubert,16445
+2026-12-28,last_7_days,57,203,Uncle Tom's Cabin by Harriet Beecher Stowe,16422
+2026-12-28,last_7_days,58,558,The Thirty-Nine Steps by John Buchan,16350
+2026-12-28,last_7_days,59,541,The Age of Innocence by Edith Wharton,16324
+2026-12-28,last_7_days,60,74,"The Adventures of Tom Sawyer, Complete by Mark Twain",16114
+2026-12-28,last_7_days,61,139,The Lost World by Arthur Conan Doyle,16002
+2026-12-28,last_7_days,62,60,The Scarlet Pimpernel by Baroness Emmuska Orczy Orczy,15957
+2026-12-28,last_7_days,63,146,A Little Princess by Frances Hodgson Burnett,15826
+2026-12-28,last_7_days,64,4276,North and South by Elizabeth Cleghorn Gaskell,15645
+2026-12-28,last_7_days,65,1727,The Odyssey by Homer,15507
+2026-12-28,last_7_days,66,7164,Gitanjali by Rabindranath Tagore,15442
+2026-12-28,last_7_days,67,131,The Pilgrim's Progress from this world to that which is to come by John Bunyan,15263
+2026-12-28,last_7_days,68,768,Wuthering Heights by Emily Brontë,15211
+2026-12-28,last_7_days,69,76,Adventures of Huckleberry Finn by Mark Twain,15176
+2026-12-28,last_7_days,70,4517,Ethan Frome by Edith Wharton,15079
+2026-12-28,last_7_days,71,37106,"Little Women; Or, Meg, Jo, Beth, and Amy by Louisa May Alcott",15073
+2026-12-28,last_7_days,72,708,The Princess and the Goblin by George MacDonald,14820
+2026-12-28,last_7_days,73,284,The House of Mirth by Edith Wharton,14670
+2026-12-28,last_7_days,74,158,Emma by Jane Austen,14572
+2026-12-28,last_7_days,75,2641,A Room with a View by E. M. Forster,14533
+2026-12-28,last_7_days,76,514,Little Women by Louisa May Alcott,14467
+2026-12-28,last_7_days,77,1497,The Republic by Plato,14431
+2026-12-28,last_7_days,78,3300,An Inquiry into the Nature and Causes of the Wealth of Nations by Adam Smith,14374
+2026-12-28,last_7_days,79,778,Five Children and It by E. Nesbit,14158
+2026-12-28,last_7_days,80,1450,Pollyanna by Eleanor H. Porter,13890
+2026-12-28,last_7_days,81,17135,Twas the Night before Christmas: A Visit from St. Nicholas by Clement Clarke Moore,13865
+2026-12-28,last_7_days,82,1448,Heidi by Johanna Spyri,13762
+2026-12-28,last_7_days,83,2226,Kim by Rudyard Kipling,13552
+2026-12-28,last_7_days,84,157,Daddy-Long-Legs by Jean Webster,13504
+2026-12-28,last_7_days,85,3207,Leviathan by Thomas Hobbes,13408
+2026-12-28,last_7_days,86,43,The strange case of Dr. Jekyll and Mr. Hyde by Robert Louis Stevenson,13348
+2026-12-28,last_7_days,87,1228,On the Origin of Species By Means of Natural Selection by Charles Darwin,13035
+2026-12-28,last_7_days,88,1998,Thus Spake Zarathustra: A Book for All and None by Friedrich Wilhelm Nietzsche,12818
+2026-12-28,last_7_days,89,67979,The Blue Castle: a novel by L. M. Montgomery,12740
+2026-12-28,last_7_days,90,1441,The Story of an African Farm by Olive Schreiner,12601
+2026-12-28,last_7_days,91,2591,Grimms' Fairy Tales by Jacob Grimm and Wilhelm Grimm,12582
+2026-12-28,last_7_days,92,16389,The Enchanted April by Elizabeth Von Arnim,12514
+2026-12-28,last_7_days,93,20203,Autobiography of Benjamin Franklin by Benjamin Franklin,12422
+2026-12-28,last_7_days,94,7166,The Home and the World by Rabindranath Tagore,12392
+2026-12-28,last_7_days,95,4300,Ulysses by James Joyce,12387
+2026-12-28,last_7_days,96,1952,The Yellow Wallpaper by Charlotte Perkins Gilman,12135
+2026-12-28,last_7_days,97,6593,"History of Tom Jones, a Foundling by Henry Fielding",12128
+2026-12-28,last_7_days,98,394,Cranford by Elizabeth Cleghorn Gaskell,11992
+2026-12-28,last_7_days,99,132,The Art of War by active 6th century B.C. Sunzi,11894
+2026-12-28,last_7_days,100,1259,Twenty years after by Alexandre Dumas and Auguste Maquet,11471
