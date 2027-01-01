@@ -1899,3 +1899,103 @@ scrape_date,window,rank,ebook_id,title_and_author,downloads
 2026-12-28,last_7_days,98,394,Cranford by Elizabeth Cleghorn Gaskell,11992
 2026-12-28,last_7_days,99,132,The Art of War by active 6th century B.C. Sunzi,11894
 2026-12-28,last_7_days,100,1259,Twenty years after by Alexandre Dumas and Auguste Maquet,11471
+2027-01-01,last_30_days,1,1342,Pride and Prejudice by Jane Austen,266162
+2027-01-01,last_30_days,2,11,Alice's Adventures in Wonderland by Lewis Carroll,175620
+2027-01-01,last_30_days,3,2701,"Moby Dick; Or, The Whale by Herman Melville",159259
+2027-01-01,last_30_days,4,84,"Frankenstein; or, The modern Prometheus by Mary Wollstonecraft Shelley",135220
+2027-01-01,last_30_days,5,1661,The Adventures of Sherlock Holmes by Arthur Conan Doyle,122619
+2027-01-01,last_30_days,6,46,A Christmas Carol in Prose; Being a Ghost Story of Christmas by Charles Dickens,116403
+2027-01-01,last_30_days,7,100,The Complete Works of William Shakespeare by William Shakespeare,99171
+2027-01-01,last_30_days,8,2600,War and Peace by graf Leo Tolstoy,95959
+2027-01-01,last_30_days,9,1184,The Count of Monte Cristo by Alexandre Dumas and Auguste Maquet,95106
+2027-01-01,last_30_days,10,345,Dracula by Bram Stoker,89622
+2027-01-01,last_30_days,11,98,A Tale of Two Cities by Charles Dickens,84189
+2027-01-01,last_30_days,12,145,Middlemarch by George Eliot,77708
+2027-01-01,last_30_days,13,18637,The Constitution of the United States of America: Analysis and Interpretation,76188
+2027-01-01,last_30_days,14,55,The Wonderful Wizard of Oz by L. Frank Baum,74089
+2027-01-01,last_30_days,15,1260,Jane Eyre: An Autobiography by Charlotte Brontë,72552
+2027-01-01,last_30_days,16,28054,The Brothers Karamazov by Fyodor Dostoyevsky,72356
+2027-01-01,last_30_days,17,135,Les Misérables by Victor Hugo,71354
+2027-01-01,last_30_days,18,174,The Picture of Dorian Gray by Oscar Wilde,71327
+2027-01-01,last_30_days,19,205,"Walden, and On The Duty Of Civil Disobedience by Henry David Thoreau",68894
+2027-01-01,last_30_days,20,2680,Meditations by Emperor of Rome Marcus Aurelius,66718
+2027-01-01,last_30_days,21,2554,Crime and Punishment by Fyodor Dostoyevsky,64039
+2027-01-01,last_30_days,22,45,Anne of Green Gables by L. M. Montgomery,63921
+2027-01-01,last_30_days,23,1400,Great Expectations by Charles Dickens,62720
+2027-01-01,last_30_days,24,36,The war of the worlds by H. G. Wells,61489
+2027-01-01,last_30_days,25,1513,Romeo and Juliet by William Shakespeare,61233
+2027-01-01,last_30_days,26,64317,The Great Gatsby by F. Scott Fitzgerald,59091
+2027-01-01,last_30_days,27,1399,Anna Karenina by graf Leo Tolstoy,57650
+2027-01-01,last_30_days,28,1232,The Prince by Niccolò Machiavelli,57519
+2027-01-01,last_30_days,29,5200,Metamorphosis by Franz Kafka,54952
+2027-01-01,last_30_days,30,996,Don Quixote by Miguel de Cervantes Saavedra,53122
+2027-01-01,last_30_days,31,35,The Time Machine by H. G. Wells,52593
+2027-01-01,last_30_days,32,7256,The Gift of the Magi by O. Henry,52483
+2027-01-01,last_30_days,33,8492,The King in Yellow by Robert W. Chambers,52349
+2027-01-01,last_30_days,34,37106,"Little Women; Or, Meg, Jo, Beth, and Amy by Louisa May Alcott",51958
+2027-01-01,last_30_days,35,120,Treasure Island by Robert Louis Stevenson,51485
+2027-01-01,last_30_days,36,74,"The Adventures of Tom Sawyer, Complete by Mark Twain",51097
+2027-01-01,last_30_days,37,2641,A Room with a View by E. M. Forster,50462
+2027-01-01,last_30_days,38,829,Gulliver's Travels into Several Remote Nations of the World by Jonathan Swift,49333
+2027-01-01,last_30_days,39,2148,The Works of Edgar Allan Poe — Volume 2 by Edgar Allan Poe,48959
+2027-01-01,last_30_days,40,10,The King James Version of the Bible,48817
+2027-01-01,last_30_days,41,768,Wuthering Heights by Emily Brontë,47687
+2027-01-01,last_30_days,42,1727,The Odyssey by Homer,46940
+2027-01-01,last_30_days,43,76,Adventures of Huckleberry Finn by Mark Twain,46735
+2027-01-01,last_30_days,44,236,The Jungle Book by Rudyard Kipling,46380
+2027-01-01,last_30_days,45,25344,The Scarlet Letter by Nathaniel Hawthorne,46378
+2027-01-01,last_30_days,46,43,The strange case of Dr. Jekyll and Mr. Hyde by Robert Louis Stevenson,45395
+2027-01-01,last_30_days,47,3207,Leviathan by Thomas Hobbes,44885
+2027-01-01,last_30_days,48,3300,An Inquiry into the Nature and Causes of the Wealth of Nations by Adam Smith,44509
+2027-01-01,last_30_days,49,164,Twenty Thousand Leagues under the Sea by Jules Verne,44250
+2027-01-01,last_30_days,50,4300,Ulysses by James Joyce,44220
+2027-01-01,last_30_days,51,1257,The three musketeers by Alexandre Dumas and Auguste Maquet,44152
+2027-01-01,last_30_days,52,6593,"History of Tom Jones, a Foundling by Henry Fielding",44116
+2027-01-01,last_30_days,53,67979,The Blue Castle: a novel by L. M. Montgomery,44111
+2027-01-01,last_30_days,54,514,Little Women by Louisa May Alcott,43700
+2027-01-01,last_30_days,55,158,Emma by Jane Austen,43433
+2027-01-01,last_30_days,56,16389,The Enchanted April by Elizabeth Von Arnim,43335
+2027-01-01,last_30_days,57,1497,The Republic by Plato,42965
+2027-01-01,last_30_days,58,10007,Carmilla by Joseph Sheridan Le Fanu,42030
+2027-01-01,last_30_days,59,394,Cranford by Elizabeth Cleghorn Gaskell,41901
+2027-01-01,last_30_days,60,1952,The Yellow Wallpaper by Charlotte Perkins Gilman,41413
+2027-01-01,last_30_days,61,1259,Twenty years after by Alexandre Dumas and Auguste Maquet,41266
+2027-01-01,last_30_days,62,2591,Grimms' Fairy Tales by Jacob Grimm and Wilhelm Grimm,39275
+2027-01-01,last_30_days,63,583,The Woman in White by Wilkie Collins,39134
+2027-01-01,last_30_days,64,2147,The Works of Edgar Allan Poe — Volume 1 by Edgar Allan Poe,38493
+2027-01-01,last_30_days,65,1998,Thus Spake Zarathustra: A Book for All and None by Friedrich Wilhelm Nietzsche,38192
+2027-01-01,last_30_days,66,41,The Legend of Sleepy Hollow by Washington Irving,38170
+2027-01-01,last_30_days,67,155,The Moonstone by Wilkie Collins,38132
+2027-01-01,last_30_days,68,204,The innocence of Father Brown by G. K. Chesterton,37972
+2027-01-01,last_30_days,69,110,Tess of the d'Urbervilles: A Pure Woman by Thomas Hardy,37895
+2027-01-01,last_30_days,70,1228,On the Origin of Species By Means of Natural Selection by Charles Darwin,37672
+2027-01-01,last_30_days,71,2160,The Expedition of Humphry Clinker by T. Smollett,37598
+2027-01-01,last_30_days,72,5230,The Invisible Man: A Grotesque Romance by H. G. Wells,37508
+2027-01-01,last_30_days,73,175,The Phantom of the Opera by Gaston Leroux,37328
+2027-01-01,last_30_days,74,132,The Art of War by active 6th century B.C. Sunzi,36697
+2027-01-01,last_30_days,75,4085,The Adventures of Roderick Random by T. Smollett,36433
+2027-01-01,last_30_days,76,6761,The Adventures of Ferdinand Count Fathom — Complete by T. Smollett,35990
+2027-01-01,last_30_days,77,203,Uncle Tom's Cabin by Harriet Beecher Stowe,35986
+2027-01-01,last_30_days,78,5197,My Life — Volume 1 by Richard Wagner,35954
+2027-01-01,last_30_days,79,20203,Autobiography of Benjamin Franklin by Benjamin Franklin,34890
+2027-01-01,last_30_days,80,541,The Age of Innocence by Edith Wharton,34384
+2027-01-01,last_30_days,81,2413,Madame Bovary by Gustave Flaubert,34216
+2027-01-01,last_30_days,82,18857,A Journey to the Centre of the Earth by Jules Verne,33633
+2027-01-01,last_30_days,83,159,The island of Doctor Moreau by H. G. Wells,33415
+2027-01-01,last_30_days,84,16,Peter Pan : by J. M. Barrie,33302
+2027-01-01,last_30_days,85,844,The Importance of Being Earnest: A Trivial Comedy for Serious People by Oscar Wilde,33165
+2027-01-01,last_30_days,86,4276,North and South by Elizabeth Cleghorn Gaskell,33076
+2027-01-01,last_30_days,87,3296,The Confessions of St. Augustine by Saint of Hippo Augustine,32862
+2027-01-01,last_30_days,88,146,A Little Princess by Frances Hodgson Burnett,32813
+2027-01-01,last_30_days,89,1080,A Modest Proposal by Jonathan Swift,32673
+2027-01-01,last_30_days,90,34901,On Liberty by John Stuart Mill,32350
+2027-01-01,last_30_days,91,139,The Lost World by Arthur Conan Doyle,32326
+2027-01-01,last_30_days,92,6133,"The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar by Maurice Leblanc",32284
+2027-01-01,last_30_days,93,128,The Arabian Nights Entertainments by Andrew Lang,32162
+2027-01-01,last_30_days,94,161,Sense and Sensibility by Jane Austen,31556
+2027-01-01,last_30_days,95,105,Persuasion by Jane Austen,31350
+2027-01-01,last_30_days,96,3600,Essays of Michel de Montaigne — Complete by Michel de Montaigne,31183
+2027-01-01,last_30_days,97,558,The Thirty-Nine Steps by John Buchan,30886
+2027-01-01,last_30_days,98,34122,Roman Society from Nero to Marcus Aurelius by Samuel Dill,30882
+2027-01-01,last_30_days,99,4517,Ethan Frome by Edith Wharton,30829
+2027-01-01,last_30_days,100,131,The Pilgrim's Progress from this world to that which is to come by John Bunyan,30727
